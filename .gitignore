@@ -1,0 +1,18 @@
+# py cache files
+_pycache_/
+*.py[cod]
+*$py.class
+
+# virtual environments
+venv/
+.venv
+
+# IDE settings
+.vscode/
+
+# generated TEKRA assembly
+*.tasm
+
+#Operating System files
+.DS_Store
+Thumbs.db
